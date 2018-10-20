@@ -1,0 +1,2 @@
+Welcome to the XmlParser wiki!
+1) install the Zero MQ application in Ubuntu 14.4 version
